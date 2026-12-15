@@ -1,0 +1,13 @@
+GANZA BAYINGANA IGOR SCHOOL BASE CONNECT — DIRECTEUR & REQUESTS UPDATE
+
+1. Banza ukuremo (Extract) iyi ZIP.
+2. Fungura index.html muri Chrome cyangwa Edge.
+3. Super Admin ni we wenyine ukora konti za Directeur n'iz'abandi bakoresha.
+4. Directeur ntiyiyandikisha ahitamo uruhare rwa Directeur; nta ruhare rwa Directeur rugaragara ku rupapuro rusanzwe rwo kwiyandikisha.
+5. Konti ya Directeur igaragara nka “Directeur”, ntabwo yitwa “Admin wa Directeur”.
+6. Directeur ashobora kureba no gusubiza ibyifuzo biri muri page “Ibyifuzo / Ubutumwa”; ntashobora gucunga konti, kwemeza konti nshya, gucunga umutekano cyangwa guhindura igenamiterere.
+7. Super Admin wenyine ni we ucunga konti, yemeza ubusabe bwo kwinjira, ahagarika konti kandi agenzura umutekano.
+8. Abakoresha bose bashobora kohereza icyifuzo; urutonde rw'ibyifuzo rugaragara kuri Directeur na Super Admin gusa.
+9. Amafoto 10 y'abanyeshuri azenguruka mu gice cy'itangiriro.
+
+ICYITONDERWA CY'INGENZI: Iyi ni prototype ikorera muri browser imwe ikoresha localStorage. Ibyifuzo ntibihita byoherezwa kuri Directeur uri ku kindi gikoresho cyangwa kuri internet. Kugira ngo Directeur na Super Admin babone ibyifuzo kuri mudasobwa zabo, kandi konti/uruhare birindwe koko, hakenewe backend, database, kwemeza abakoresha kuri server, password hashing na HTTPS. Uruhare rugaragazwa na frontend yonyine ntiruhagije kurinda website iri kuri internet.
